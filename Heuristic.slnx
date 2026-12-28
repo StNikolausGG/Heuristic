@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Heuristic/Heuristic.vcxproj" Id="d9f279d1-c405-4389-92dc-a52242bde391" />
+</Solution>
